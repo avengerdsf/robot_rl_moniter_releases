@@ -1,0 +1,30 @@
+[
+  {
+    "tag_name": "v3.0.17",
+    "prerelease": false,
+    "published_at": "2026-12-15T14:05:34Z",
+    "body": "默认通过公开版本清单检查更新、直连安装包，解决多台训练机共用出口时 GitHub API 限流的问题。无需配置令牌或 SSH 密钥。\n\n旧版可在「版本管理」中选择本页的 .whl 文件进行离线升级，升级后刷新入口面板。\n\nSHA-256: `e85bc2b7d478d274440d59ed8b084fb7ab155304f96960dbd8f1958111fc1979`",
+    "assets": [
+      {
+        "id": 885411241,
+        "name": "robot_rl_moniter-3.0.17-py3-none-any.whl",
+        "size": 213086,
+        "digest": "sha256:e85bc2b7d478d274440d59ed8b084fb7ab155304f96960dbd8f1958111fc1979"
+      }
+    ]
+  },
+  {
+    "tag_name": "v3.0.16",
+    "prerelease": false,
+    "published_at": "2026-12-15T14:01:13Z",
+    "body": "本版起默认从公开发布仓库检查更新，无需配置 SSH 密钥或 GitHub 令牌。\n\n旧版可在「版本管理」中选择本页的 .whl 文件进行离线升级，升级后刷新入口面板。\n\nSHA-256: `06b33b20b2330f8d29e45bf8cac84f83f7fbc3869b58a02f7b5cbf95d17ace5a`",
+    "assets": [
+      {
+        "id": 885393155,
+        "name": "robot_rl_moniter-3.0.16-py3-none-any.whl",
+        "size": 212906,
+        "digest": "sha256:06b33b20b2330f8d29e45bf8cac84f83f7fbc3869b58a02f7b5cbf95d17ace5a"
+      }
+    ]
+  }
+]
