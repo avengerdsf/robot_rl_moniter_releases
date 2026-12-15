@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "v3.1.2",
+    "prerelease": false,
+    "published_at": "2026-12-15T17:41:58Z",
+    "body": "支持主机转发和 SSH 隧道，训练、配置、播放和曲线共用主机入口。新增服务器资源列表，优化版本管理和设备选择。\n\n主机及训练机升级到 3.1.2 后，管理员可在「服务器管理 → 端口管理」同步修改远端面板监听及转发端口，保留训练进程。",
+    "assets": [
+      {
+        "id": 886355644,
+        "name": "robot_rl_moniter-3.1.2-py3-none-any.whl",
+        "size": 235954,
+        "digest": "sha256:a71db21557b9bae04173aceacc56067f03ab2e391b2e7408d957341121f25912"
+      }
+    ]
+  },
+  {
     "tag_name": "v3.0.19",
     "prerelease": false,
     "published_at": "2026-12-15T14:20:18Z",
