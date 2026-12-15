@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "v3.0.18",
+    "prerelease": false,
+    "published_at": "2026-12-15T14:13:33Z",
+    "body": "升级目标支持一键全选和取消，自动跳过不可升级的设备。精简版本管理界面，为设备列表留出更多空间。",
+    "assets": [
+      {
+        "id": 885445117,
+        "name": "robot_rl_moniter-3.0.18-py3-none-any.whl",
+        "size": 213223,
+        "digest": "sha256:82b156f2c9488fb267e2ba90eb875ce6c01d9d83d0ecc6c9341f3b1442c1caac"
+      }
+    ]
+  },
+  {
     "tag_name": "v3.0.17",
     "prerelease": false,
     "published_at": "2026-12-15T14:05:34Z",
