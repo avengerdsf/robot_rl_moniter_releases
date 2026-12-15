@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "v3.0.19",
+    "prerelease": false,
+    "published_at": "2026-12-15T14:20:18Z",
+    "body": "设备勾选和全选独立于更新状态。检查更新时仍可调整选择，检查结果保留勾选。确认升级时只列出本次能安装的设备。",
+    "assets": [
+      {
+        "id": 885475257,
+        "name": "robot_rl_moniter-3.0.19-py3-none-any.whl",
+        "size": 213296,
+        "digest": "sha256:24a8a36771d3425178045c451a029a15855def47fc011e7dbf2b19d17736d8af"
+      }
+    ]
+  },
+  {
     "tag_name": "v3.0.18",
     "prerelease": false,
     "published_at": "2026-12-15T14:13:33Z",
